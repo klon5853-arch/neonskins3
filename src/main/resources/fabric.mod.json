@@ -1,0 +1,4 @@
+{"schemaVersion":1,"id":"neonskins","version":"1.9.0","name":"Neon Skins","environment":"client",
+ "entrypoints":{"client":["neonskins.NeonSkins"]},
+ "mixins":["neonskins.mixins.json"],
+ "depends":{"minecraft":"1.21.4","fabric-api":"*"}}
